@@ -4,6 +4,8 @@ Although drawings can be made dynamic by clearing and recreating the entire draw
 
 To make a drawing dynamic we can use the `DrawCommand` object returned from the draw method. Simply modify the command's properties to dynamically change the drawing.
 
+This example is a direct port of the [Dear PyGui example](https://github.com/hoffstadt/DearPyGui/wiki/Drawing-API#modification), for easy comparison.
+
 ``` python
 from dearpygui_obj import start_gui, set_render_callback
 from dearpygui_obj.data import color_from_rgba8
